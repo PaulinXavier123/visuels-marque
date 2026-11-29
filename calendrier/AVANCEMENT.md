@@ -1,4 +1,4 @@
-# Avancement du calendrier (mis à jour le 28 novembre 2026, 7 h GMT)
+# Avancement du calendrier (mis à jour le 29 novembre 2026, 6 h 30 GMT)
 
 Rythme : 2 publications par jour et par réseau, à 8 h et 14 h GMT, 7 jours sur 7, sans décalage. Ordre des créneaux : J2 à J9, J11 à J16, J10 (Black Friday, le 27/11 à 8 h), puis J17 à J30.
 
@@ -14,10 +14,12 @@ Rythme : 2 publications par jour et par réseau, à 8 h et 14 h GMT, 7 jours sur
 | J16 | Publié le 26/11 à 14 h |
 | J10 | Black Friday : le 27/11 à 8 h. Visuels v2 prêts dans j10v2 |
 | J17 | Publié le 27/11 à 14 h |
-| J18 | Programmé le 28/11 à 8 h |
-| J19 | Programmé le 28/11 à 14 h (texte Facebook adapté : « Depuis une dizaine de jours… Une question pour faire le point ») |
+| J18 | Publié le 28/11 à 8 h |
+| J19 | Publié le 28/11 à 14 h (texte Facebook adapté : « Depuis une dizaine de jours… Une question pour faire le point ») |
 | J20 | Programmé le 29/11 à 8 h |
-| J21 à J30 | Textes dans posts.json (J21 le 29/11 à 14 h, J22 le 30/11 à 8 h, etc.) ; visuels à produire avec outils/ (design.py : scene, icon_list, icon_list_compact, cover_icon ; render.py : typo, avant_apres). Éviter les glyphes ≠ → ✓ dans les visuels |
+| J21 | Programmé le 29/11 à 14 h |
+| J22 | Programmé le 30/11 à 8 h |
+| J23 à J30 | Textes dans posts.json (J23 le 30/11 à 14 h, J24 le 01/12 à 8 h, etc.) | ; visuels à produire avec outils/ (design.py : scene, icon_list, icon_list_compact, cover_icon ; render.py : typo, avant_apres). Éviter les glyphes ≠ → ✓ dans les visuels |
 
 ## Textes à adapter selon le jour réel de publication
 - J19 Facebook : « Une question dominicale » (à reformuler si le jour n'est pas un dimanche).
