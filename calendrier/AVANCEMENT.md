@@ -1,4 +1,4 @@
-# Avancement du calendrier (mis à jour le 30 novembre 2026, 3 h 30 GMT)
+# Avancement du calendrier (mis à jour le 5 décembre 2026, 0 h 45 GMT)
 
 Rythme : 2 publications par jour et par réseau, à 8 h et 14 h GMT, 7 jours sur 7, sans décalage. Ordre des créneaux : J2 à J9, J11 à J16, J10 (Black Friday, le 27/11 à 8 h), puis J17 à J30.
 
@@ -32,3 +32,19 @@ Rythme : 2 publications par jour et par réseau, à 8 h et 14 h GMT, 7 jours sur
 - Identifiants Buffer : organisation 670c0b83daa6d3430dc5eced · LinkedIn 6afdad98ece6dfde5f0b437c · Facebook 6afda1dbece6dfde5f0aad45 · Instagram 6afdae87ece6dfde5f0b4b73.
 - Buffer : 10 publications programmées au plus ; créer avec `customScheduled` et `dueAt` en UTC (= GMT). Images par adresse raw.githubusercontent.com du dépôt, avec texte alternatif. Ne jamais publier à d'autres heures que 8 h et 14 h.
 - Visuels : voir `outils/SKILL.md`. Vérifier d'abord l'état de la file avec list_posts avant de publier, pour éviter les doublons.
+
+
+## Phase 2 (à partir du 5 décembre 2026) : stratégie « parcours client »
+Voir `calendrier/STRATEGIE_CLIENTS.md` : parcours (attirer, faire réfléchir, convaincre, inviter), façon de penser et expériences réelles, AUCUNE histoire fictive, AUCUN chiffre non vérifiable, poser la question si une expérience manque.
+
+Fin de l'ancien calendrier : J28 et J29 publiés le 04/12 ; J30 (LinkedIn, Facebook) et J29 (Instagram) le 05/12 à 8 h ; J30 Instagram le 05/12 à 14 h.
+
+| Série 1 (visuels dans p1 à p5) | Créneau (GMT) | Place dans le parcours |
+|---|---|---|
+| LinkedIn : « la visibilité n'est probablement pas votre problème » (trajet du client) | 05/12 à 14 h | Attirer |
+| Facebook : « où vos clients s'arrêtent-ils ? » (trois situations) | 05/12 à 14 h | Faire réfléchir |
+| LinkedIn : « publier davantage ne corrige pas un message flou » | 06/12 à 8 h | Faire réfléchir et convaincre |
+| Facebook : « sans réponse claire, le prix devient le seul repère » | 06/12 à 8 h | Convaincre |
+| Instagram : carrousel « un contenu isolé ne vend pas » (le parcours lui-même) | 06/12 à 8 h | Inviter |
+
+Prochains créneaux à remplir : 06/12 à 14 h, puis chaque jour à 8 h et 14 h. Les contenus qui parlent d'expériences vécues attendent les réponses de la personne (erreur longtemps commise, cas client réel anonymisé, façon réelle de démarrer un accompagnement).
